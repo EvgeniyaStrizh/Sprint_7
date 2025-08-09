@@ -1,0 +1,3 @@
+test_create_courier_missing_field
+missing_field=login
+courier_data=('jojinurwob', 'dxamsvsmpi', 'jgudzmeztv')
