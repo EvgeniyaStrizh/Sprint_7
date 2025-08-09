@@ -1,0 +1,3 @@
+test_create_courier_missing_field
+missing_field=firstName
+courier_data=('mbhxsmmvcf', 'oraempjqky', 'rbbkbimcuz')

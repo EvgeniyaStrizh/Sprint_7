@@ -1,0 +1,1 @@
+{"uuid": "487b22ed-d3ce-4087-acff-ced6817d1f75", "children": ["718d65c2-0d9b-4fcb-958f-7bc424aedcf4"], "befores": [{"name": "registered_courier", "status": "passed", "start": 1754645525490, "stop": 1754645525917}], "afters": [{"name": "registered_courier::0", "status": "passed", "start": 1754645526342, "stop": 1754645527145}], "start": 1754645525490, "stop": 1754645527145}

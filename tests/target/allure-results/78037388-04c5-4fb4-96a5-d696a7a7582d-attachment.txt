@@ -1,0 +1,1 @@
+{'first_name': 'hzwfq', 'last_name': 'mhxwnqck', 'address': 'axaudhfuramklkl', 'metro_station': 6, 'phone': '+70220551571', 'rent_time': 3, 'delivery_date': '2023-06-06', 'comment': 'eqpkxxofdadqumzdvscu'}
